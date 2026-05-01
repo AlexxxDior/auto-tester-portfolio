@@ -1,0 +1,18 @@
+[project]
+name = "auto-tester-portfolio"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Tom",email = "tom@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pytest (>=9.0.3,<10.0.0)",
+    "pydantic[email] (>=2.13.3,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
